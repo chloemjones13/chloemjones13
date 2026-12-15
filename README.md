@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Hi, I'm Chloe. M.S. Data Science and Analytics, Georgetown University."/>
+<img src="img/header.svg" width="100%" alt="Hi, I'm Chloe. M.S. Data Science and Analytics, Georgetown University."/>
 
 <p align="center">
   <a href="https://chloejones.georgetown.domains">
@@ -10,33 +10,33 @@
   <a href="https://chloejones.georgetown.domains"><img src="https://img.shields.io/badge/visit%20my%20portfolio-chloejones.georgetown.domains-FF4FA3?style=for-the-badge&labelColor=D6337F" alt="Portfolio: chloejones.georgetown.domains"/></a>
 </p>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="img/divider.svg" width="100%" alt=""/>
 
-<img src="assets/label-about.svg" height="56" alt="about me"/>
+<img src="img/label-about.svg" height="56" alt="about me"/>
 
 - **M.S. Data Science & Analytics @ Georgetown** (DSAN, Fall 2027) · B.S. Computer Science, Texas State (minors in Math & Data Analytics)
 - Built LLM agent tooling with **LangChain + LangGraph** as an AI/ML intern at **Nokia**
 - Co-author, **ACM BCB 2026**: predicting comorbidities from N3C electronic health record data
 - Four years of D1 soccer at Texas State; captained the team to the program's first conference title
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="img/divider.svg" width="100%" alt=""/>
 
-<img src="assets/label-projects.svg" height="56" alt="featured projects"/>
+<img src="img/label-projects.svg" height="56" alt="featured projects"/>
 
 <p align="center">
-  <a href="https://github.com/chloemjones13/6600_Final_Project"><img src="assets/card-ecg.svg" width="48%" alt="DSAN 6600: Sex-matched vs. more data for ECG models. A 1D CNN trained female-only, male-only, and combined on PTB-XL, plus a pretrained HuBERT-ECG extension."/></a>
-  <a href="https://chloejones.georgetown.domains/dsan-5000/"><img src="assets/card-ravelry.svg" width="48%" alt="DSAN 5000: What drives content popularity? Ravelry API data, a popularity score from five engagement metrics, and unsupervised and supervised models."/></a>
+  <a href="https://github.com/chloemjones13/6600_Final_Project"><img src="img/card-ecg.svg" width="48%" alt="DSAN 6600: Sex-matched vs. more data for ECG models. A 1D CNN trained female-only, male-only, and combined on PTB-XL, plus a pretrained HuBERT-ECG extension."/></a>
+  <a href="https://chloejones.georgetown.domains/dsan-5000/"><img src="img/card-ravelry.svg" width="48%" alt="DSAN 5000: What makes a knitting pattern popular? Ravelry API data, a custom popularity score, and unsupervised and supervised models."/></a>
 </p>
 <p align="center">
-  <a href="https://github.com/chloemjones13/5100_Final_Project"><img src="assets/card-polarization.svg" width="48%" alt="DSAN 5100: Polarization and economic uncertainty, 1980 to 2026. Time series analysis and FRED EDA."/></a>
-  <a href="https://github.com/chloemjones13/Projects"><img src="assets/card-birds.svg" width="48%" alt="Bird species classifier: a CNN across 525 species with 79.62% test accuracy."/></a>
+  <a href="https://github.com/chloemjones13/5100_Final_Project"><img src="img/card-polarization.svg" width="48%" alt="DSAN 5100: Polarization and economic uncertainty, 1980 to 2026. Time series analysis and FRED EDA."/></a>
+  <a href="https://github.com/chloemjones13/Projects"><img src="img/card-birds.svg" width="48%" alt="Bird species classifier: a CNN across 525 species with 79.62% test accuracy."/></a>
 </p>
 
-<p align="center"><sub>DSAN 5000 project: <a href="https://chloejones.georgetown.domains/dsan-5000/">live site</a> · <a href="https://github.com/chloemjones13/5000_Final_Project">code</a></sub></p>
+<p align="center"><sub>Ravelry project: <a href="https://chloejones.georgetown.domains/dsan-5000/">live site</a> · <a href="https://github.com/chloemjones13/5000_Final_Project">code</a></sub></p>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="img/divider.svg" width="100%" alt=""/>
 
-<img src="assets/label-toolbox.svg" height="56" alt="toolbox"/>
+<img src="img/label-toolbox.svg" height="56" alt="toolbox"/>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-FFD6E8?style=for-the-badge&logo=python&logoColor=FF4FA3" alt="Python"/>
@@ -53,4 +53,4 @@
   <img src="https://img.shields.io/badge/Git-FFD6E8?style=for-the-badge&logo=git&logoColor=FF4FA3" alt="Git"/>
 </p>
 
-<img src="assets/footer.svg" width="100%" alt="Thanks for stopping by!"/>
+<img src="img/footer.svg" width="100%" alt="Thanks for stopping by!"/>
