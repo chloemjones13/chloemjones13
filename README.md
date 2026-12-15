@@ -25,14 +25,14 @@
 
 <p align="center">
   <a href="https://github.com/chloemjones13/6600_Final_Project"><img src="assets/card-ecg.svg" width="48%" alt="DSAN 6600: Sex-matched vs. more data for ECG models. A 1D CNN trained female-only, male-only, and combined on PTB-XL, plus a pretrained HuBERT-ECG extension."/></a>
-  <a href="https://chloejones.georgetown.domains/dsan-5000/"><img src="assets/card-ravelry.svg" width="48%" alt="DSAN 5000: What makes a knitting pattern popular? Ravelry API data, a custom popularity score, and unsupervised and supervised models."/></a>
+  <a href="https://chloejones.georgetown.domains/dsan-5000/"><img src="assets/card-ravelry.svg" width="48%" alt="DSAN 5000: What drives content popularity? Ravelry API data, a popularity score from five engagement metrics, and unsupervised and supervised models."/></a>
 </p>
 <p align="center">
   <a href="https://github.com/chloemjones13/5100_Final_Project"><img src="assets/card-polarization.svg" width="48%" alt="DSAN 5100: Polarization and economic uncertainty, 1980 to 2026. Time series analysis and FRED EDA."/></a>
   <a href="https://github.com/chloemjones13/Projects"><img src="assets/card-birds.svg" width="48%" alt="Bird species classifier: a CNN across 525 species with 79.62% test accuracy."/></a>
 </p>
 
-<p align="center"><sub>Ravelry project: <a href="https://chloejones.georgetown.domains/dsan-5000/">live site</a> · <a href="https://github.com/chloemjones13/5000_Final_Project">code</a></sub></p>
+<p align="center"><sub>DSAN 5000 project: <a href="https://chloejones.georgetown.domains/dsan-5000/">live site</a> · <a href="https://github.com/chloemjones13/5000_Final_Project">code</a></sub></p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
