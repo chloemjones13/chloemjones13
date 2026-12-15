@@ -1,8 +1,8 @@
-<img src="assets/header.svg" width="100%" alt="Hi, I'm Chloe. Welcome to my corner of GitHub."/>
+<img src="assets/header.svg" width="100%" alt="Hi, I'm Chloe. M.S. Data Science and Analytics, Georgetown University."/>
 
 <p align="center">
   <a href="https://chloejones.georgetown.domains">
-    <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=24&pause=1000&color=FF4FA3&center=true&vCenter=true&width=640&lines=M.S.+Data+Science+%40+Georgetown+(DSAN);B.S.+Computer+Science+%40+Texas+State;Former+D1+soccer+captain" alt="M.S. Data Science at Georgetown. B.S. Computer Science at Texas State. Former D1 soccer captain."/>
+    <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=24&pause=1000&color=FF4FA3&center=true&vCenter=true&width=640&lines=B.S.+Computer+Science+%40+Texas+State;AI%2FML+intern+%40+Nokia;ACM+BCB+2026+co-author;Former+D1+soccer+captain" alt="B.S. Computer Science at Texas State. AI/ML intern at Nokia. ACM BCB 2026 co-author. Former D1 soccer captain."/>
   </a>
 </p>
 
@@ -10,7 +10,7 @@
   <a href="https://chloejones.georgetown.domains"><img src="https://img.shields.io/badge/visit%20my%20portfolio-chloejones.georgetown.domains-FF4FA3?style=for-the-badge&labelColor=D6337F" alt="Portfolio: chloejones.georgetown.domains"/></a>
 </p>
 
-<img src="assets/knit-divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 <img src="assets/label-about.svg" height="56" alt="about me"/>
 
@@ -19,7 +19,7 @@
 - Co-author, **ACM BCB 2026**: predicting comorbidities from N3C electronic health record data
 - Four years of D1 soccer at Texas State; captained the team to the program's first conference title
 
-<img src="assets/knit-divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 <img src="assets/label-projects.svg" height="56" alt="featured projects"/>
 
@@ -34,7 +34,7 @@
 
 <p align="center"><sub>Ravelry project: <a href="https://chloejones.georgetown.domains/dsan-5000/">live site</a> · <a href="https://github.com/chloemjones13/5000_Final_Project">code</a></sub></p>
 
-<img src="assets/knit-divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 <img src="assets/label-toolbox.svg" height="56" alt="toolbox"/>
 
