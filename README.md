@@ -1,4 +1,4 @@
-<img src="img/header.svg" width="100%" alt="Hi, I'm Chloe. M.S. Data Science and Analytics, Georgetown University."/>
+<img src="img/header-stars.svg" width="100%" alt="Hi, I'm Chloe. M.S. Data Science and Analytics, Georgetown University."/>
 
 <a href="https://chloejones.georgetown.domains"><img src="img/intro.svg" width="100%" alt="B.S. Computer Science at Texas State. AI/ML intern at Nokia. ACM BCB 2026 co-author. Former D1 soccer captain. Visit my portfolio: chloejones.georgetown.domains"/></a>
 
@@ -18,4 +18,4 @@
 
 <img src="img/toolbox.svg" width="100%" alt="Toolbox: Python, R, SQL, PyTorch, TensorFlow, scikit-learn, pandas, NumPy, LangChain / LangGraph, Quarto, Jupyter, Git"/>
 
-<img src="img/footer.svg" width="100%" alt="Thanks for stopping by!"/>
+<img src="img/footer-stars.svg" width="100%" alt="Thanks for stopping by!"/>
