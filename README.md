@@ -7,15 +7,14 @@
 <img src="img/projects-banner.svg" width="100%" alt="Featured projects"/>
 
 <p align="center">
-  <a href="https://github.com/chloemjones13/6600_Final_Project"><img src="img/project-ecg.svg" width="48%" alt="DSAN 6600: Sex-matched vs. more data for ECG models. A 1D CNN trained female-only, male-only, and combined on PTB-XL, plus a pretrained HuBERT-ECG extension."/></a>
-  <a href="https://chloejones.georgetown.domains/dsan-5000/"><img src="img/project-ravelry.svg" width="48%" alt="DSAN 5000: What makes a knitting pattern popular? Ravelry API data, a custom popularity score, and unsupervised and supervised models."/></a>
-</p>
-<p align="center">
-  <a href="https://github.com/chloemjones13/5100_Final_Project"><img src="img/project-polarization.svg" width="48%" alt="DSAN 5100: Polarization and economic uncertainty, 1980 to 2026. Time series analysis and FRED EDA."/></a>
-  <a href="https://github.com/chloemjones13/Projects"><img src="img/project-birds.svg" width="48%" alt="Intro to ML: Bird species classifier. A CNN across 525 species with 79.62% test accuracy."/></a>
+<a href="https://github.com/chloemjones13/6600_Final_Project"><img src="img/projects/ecg.svg" width="48%" alt="DSAN 6600: Sex-matched vs. more data for ECG models. A 1D CNN trained female-only, male-only, and combined on PTB-XL, plus a pretrained HuBERT-ECG extension."/></a> <a href="https://chloejones.georgetown.domains/dsan-5000/"><img src="img/projects/ravelry.svg" width="48%" alt="DSAN 5000: What makes a knitting pattern popular? Ravelry API data, a custom popularity score, and unsupervised and supervised models."/></a><br>
+<a href="https://github.com/chloemjones13/6600_Final_Project"><img src="img/projects/btn-code.svg" width="48%" alt="View code"/></a> <a href="https://chloejones.georgetown.domains/dsan-5000/"><img src="img/projects/btn-site-half.svg" width="24%" alt="Live site"/></a><a href="https://github.com/chloemjones13/5000_Final_Project"><img src="img/projects/btn-code-half.svg" width="24%" alt="View code"/></a>
 </p>
 
-<p align="center"><sub>Ravelry project: <a href="https://chloejones.georgetown.domains/dsan-5000/">live site</a> · <a href="https://github.com/chloemjones13/5000_Final_Project">code</a></sub></p>
+<p align="center">
+<a href="https://github.com/chloemjones13/5100_Final_Project"><img src="img/projects/polarization.svg" width="48%" alt="DSAN 5100: Polarization and economic uncertainty, 1980 to 2026. Time series analysis and FRED EDA."/></a> <a href="https://github.com/chloemjones13/Projects"><img src="img/projects/birds.svg" width="48%" alt="Intro to ML: Bird species classifier. A CNN across 525 species with 79.62% test accuracy."/></a><br>
+<a href="https://github.com/chloemjones13/5100_Final_Project"><img src="img/projects/btn-code.svg" width="48%" alt="View code"/></a> <a href="https://github.com/chloemjones13/Projects"><img src="img/projects/btn-code.svg" width="48%" alt="View code"/></a>
+</p>
 
 <img src="img/toolbox.svg" width="100%" alt="Toolbox: Python, R, SQL, PyTorch, TensorFlow, scikit-learn, pandas, NumPy, LangChain / LangGraph, Quarto, Jupyter, Git"/>
 
